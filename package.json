@@ -1,0 +1,16 @@
+{
+  "name": "lab11",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nw src/",
+    "build": "nwbuild --mode=build --platform=win --arch=x64 --outDir=dist --srcDir=\"src/**/*\""
+  },
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "nw": "^0.120.0",
+    "nw-builder": "^4.2.3"
+  }
+}
